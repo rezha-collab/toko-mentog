@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toko Bebek – Mentog & Bebek Lokal</title>
+    <style>
+      :root {
+        --primary: #2f7d32;
+        --secondary: #e8f5e9;
+        --dark: #1b5e20;
+        --light: #ffffff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #333;
+        line-height: 1.6;
+      }
+      header {
+        background: linear-gradient(135deg, var(--primary), var(--dark));
+        color: var(--light);
+        padding: 60px 20px;
+        text-align: center;
+      }
+      header h1 {
+        margin-bottom: 10px;
+        font-size: 2.5rem;
+      }
+      header p {
+        font-size: 1.1rem;
+      }
+      .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 24px;
+        background: var(--light);
+        color: var(--dark);
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+      }
+      section {
+        padding: 60px 20px;
+      }
+      .container {
+        max-width: 1100px;
+        margin: auto;
+      }
+      h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        color: var(--dark);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: var(--secondary);
+        padding: 24px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      }
+      .card h3 {
+        margin-top: 0;
+        color: var(--primary);
+      }
+      .card ul {
+        padding-left: 18px;
+      }
+      .cta {
+        background: var(--primary);
+        color: var(--light);
+        text-align: center;
+        padding: 50px 20px;
+      }
+      footer {
+        background: #f5f5f5;
+        text-align: center;
+        padding: 20px;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Toko Bebek & Mentog</h1>
+      <p>Menyediakan Bebek & Mentog Berkualitas – Anakan hingga Dewasa</p>
+      <a href="#produk" class="btn">Lihat Produk</a>
+    </header>
+
+    <section id="produk">
+      <div class="container">
+        <h2>Produk Kami</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Mentog Jumbo</h3>
+            <ul>
+              <li>Anakan Mentog Jumbo</li>
+              <li>Mentog Jumbo Remaja</li>
+              <li>Mentog Jumbo Dewasa</li>
+            </ul>
+            <p>
+              Cocok untuk peternakan dan konsumsi dengan ukuran besar dan
+              pertumbuhan cepat.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Mentog Rambon</h3>
+            <ul>
+              <li>Anakan Mentog Rambon</li>
+              <li>Mentog Rambon Remaja</li>
+              <li>Mentog Rambon Dewasa</li>
+            </ul>
+            <p>
+              Dikenal kuat, tahan penyakit, dan cocok untuk dikembangkan di
+              berbagai daerah.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Mentog Lokal</h3>
+            <ul>
+              <li>Anakan Mentog Lokal</li>
+              <li>Mentog Lokal Remaja</li>
+              <li>Mentog Lokal Dewasa</li>
+            </ul>
+            <p>Adaptif dengan lingkungan lokal dan perawatan relatif mudah.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Siap Pesan?</h2>
+      <p>Hubungi kami untuk informasi harga dan ketersediaan stok</p>
+      <p><strong>WhatsApp:</strong> 088221375231</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Toko Bebek. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
